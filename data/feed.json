@@ -32,12 +32,12 @@
   "items": [
     {
       "title": "Rogue Agent Incident Dashboard",
-      "link": "https://nightingalecollective.org/incidents/",
+      "link": "https://nightingaleai.org/incidents/",
       "description": "",
       "pubDate": "Thu, 12 Nov 2026 20:00:00 GMT",
       "isoDate": "2026-11-12T20:00:00.000Z",
       "author": "Alice Blair",
-      "guid": "https://nightingalecollective.org/incidents/",
+      "guid": "https://nightingaleai.org/incidents/",
       "category": "Manual",
       "source": "Manual",
       "feedTitle": "Manual items"
